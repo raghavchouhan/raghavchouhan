@@ -75,9 +75,9 @@ I'm a first-year B.Tech Computer Science student at Rungta International Skills 
 
 **Field notes**
 
-- Took part in a Google Gemini college hackathon.
+- Took part in so many hackathons.
 - Working with a team on Gesto, an Indian Sign Language recognition concept.
-- Taking part in student-ambassador and campus technology initiatives.
+- Taking part in student-ambassador and other crazy campus technology initiatives.
 - Looking for hackathons, developer communities and open-source projects to learn from, and fellow builders to learn with.
 
 <p align="center">
